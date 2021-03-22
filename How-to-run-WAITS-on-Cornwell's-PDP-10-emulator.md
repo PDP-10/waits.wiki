@@ -5,3 +5,5 @@
 - Unzip the SYS00x disk images.
 - Run `pdp10-ka waits.ini` or `pdp10-ka wabbn.ini`.
 - Type `go 200` to start system.
+
+Note, the COMCSS[S,SYS] file is damaged and needs to be restored from tape to build the monitor.
