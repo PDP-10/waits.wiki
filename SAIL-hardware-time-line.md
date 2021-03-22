@@ -15,9 +15,12 @@
 | &nbsp;&nbsp;&nbsp; April | Ampex core (128K)
 | &nbsp;&nbsp;&nbsp; May | Video Switch
 | 1973 Jan. | Xerox Graphics Printer
-| 1974 Apr. | BBN pager|
-| 1976 Jun. | KL10 processor |
-| 1983 | RH20, RP07 disks
+| 1974 Apr. | BBN pager
+| 1976 Jun. | KL10 processor
+| 1979 Oct. | F2 processor (for CCRMA)
+| 1982 Mar. | DDT bell
+| 1983 Oct. | RH20, RP07 disks
 
 Sources:  
-From https://apps.dtic.mil/dtic/tr/fulltext/u2/776233.pdf
+- https://apps.dtic.mil/dtic/tr/fulltext/u2/776233.pdf  
+- Saildart files.
