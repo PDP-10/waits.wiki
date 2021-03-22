@@ -16,3 +16,4 @@ A proposed list of initial topics for WAITS study and exhibits:
 1. How to run WAITS on one of the C code simulators
 1. WAITS dressage - regression test protocols
 1. Running Stanford [1,3] DMP files using a light weight WAITS runtime.
+1. How to run Spacewar.
