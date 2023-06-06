@@ -17,6 +17,7 @@
 | 1973 Jan. | Xerox Graphics Printer
 | 1974 Apr. | BBN pager
 | 1976 Jun. | KL10 processor
+| 1977 Sep. | Foonly C1 channels replace the old Petit disk controller
 | 1979 Oct. | F2 processor (for CCRMA)
 | 1982 Mar. | DDT bell
 | 1983 Oct. | RH20, RP07 disks
