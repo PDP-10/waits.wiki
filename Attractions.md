@@ -14,5 +14,5 @@ Work in progress.  Please contribute.
 - Prancing Pony
 - Networking: TCP/IP, Arpanet, PUP
 - Music and the [Samson Box](https://gunkies.org/wiki/Samson_Box) (Systems Concepts digital synthesizer)
-- The [SAIL](https://gunkies.org/wiki/Stanford_Artificial_Intelligence_Language)programming language
+- The [SAIL](https://gunkies.org/wiki/Stanford_Artificial_Intelligence_Language) programming language
 - KCC, an early C compiler
