@@ -5,6 +5,7 @@ Work in progress.  Please contribute.
 - III display apps:
   - Spacewar
   - SUDS
+  - GEOMED
 - DD display apps:
   - E text editor (part of the [TV-Edit](https://gunkies.org/wiki/TVEDIT) family)
 - TeX
