@@ -23,5 +23,5 @@
 | 1983 Oct. | RH20, RP07 disks
 
 Sources:  
-- https://apps.dtic.mil/dtic/tr/fulltext/u2/776233.pdf  
+- https://apps.dtic.mil/sti/tr/pdf/AD0776233.pdf
 - Saildart files.
